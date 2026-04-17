@@ -1,3 +1,4 @@
+package org.diegoraguay.model;
 public class Gato {
     private String nombre;
     private String color;    

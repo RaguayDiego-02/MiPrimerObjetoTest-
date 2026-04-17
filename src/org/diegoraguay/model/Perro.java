@@ -1,3 +1,4 @@
+package org.diegoraguay.model;
 public class Perro {
      //atributos de clase: nombre y color
     private String nombre;

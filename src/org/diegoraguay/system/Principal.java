@@ -1,8 +1,7 @@
-
 package org.diegoraguay.system;
 
-import org.diegoraguay.Perro; 
-import org.diegoraguay.Gato; 
+import org.diegoraguay.model.Perro; 
+import org.diegoraguay.model.Gato; 
 
 /**
  *
