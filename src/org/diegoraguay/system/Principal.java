@@ -34,6 +34,8 @@ public class Principal {
         System.out.println("Agregando color...");
         System.out.println("Color despues del set: " + felipe.getColor() + ". ");
         
+        
+        System.out.println("El profe creo un nuevo perro por timepo yo no ");
                 
     }
 }
